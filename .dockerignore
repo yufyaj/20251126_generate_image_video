@@ -1,0 +1,13 @@
+Dockerfile
+.dockerignore
+node_modules
+npm-debug.log
+README.md
+.next
+.git
+terraform
+*.tfvars
+*.tfstate*
+.env
+.env.*
+!.env.example
